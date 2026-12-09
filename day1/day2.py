@@ -1,0 +1,10 @@
+a=100
+b="nagi"
+c="True"
+d=10.5
+e=a+d
+print(type(100))
+print(type("nagi"))
+print(type("True"))
+print(type(d))
+print(type(e))

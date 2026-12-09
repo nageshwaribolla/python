@@ -1,0 +1,17 @@
+a=100
+a=float(a)
+print(type(a))
+print(a)
+b=1.5
+b=int(b)
+print(type(b))
+print(b)
+c='1'
+c=int(c)
+print(type(c))
+print(c)
+d='2'
+print(type(d))
+d=float(d)
+print(type(d))
+print(d)
